@@ -1,0 +1,1 @@
+{"n": 3289, "source": "held-out 20% test split", "ensemble": {"accuracy": 0.9735, "tn": 2083, "fp": 62, "fn": 25, "tp": 1119}, "models": {"naive_bayes": 0.9577, "random_forest": 0.9745, "svm": 0.9748, "logistic_regression": 0.958, "xgb": 0.9632}}
